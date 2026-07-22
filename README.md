@@ -14,6 +14,14 @@ npm test
 npm run lint
 ```
 
+## Publicación
+
+El sitio se publica automáticamente en GitHub Pages cuando hay cambios en `master`:
+
+`https://cefeDev.github.io/portafolio/`
+
+El workflow usa `npm run build:pages`, genera una salida estática compatible con la ruta del repositorio y despliega el contenido de `dist/client`.
+
 ## Contenido y conocimiento
 
 - `docs/portfolio-content.md` es la fuente editorial del sitio.

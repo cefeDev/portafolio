@@ -14,6 +14,7 @@ Portafolio v1 implementado con base documental inicial y presentación visual da
 - Foto de perfil optimizada en `public/profile.jpg` (~67 KB).
 - UI orientada a portfolio, stack y proyectos, con dark theme cyberpunk sutil.
 - Tarjetas de MentePediatrApp, Beauty Salon y Auction App con enlaces públicos o al perfil de GitHub cuando el repositorio es privado.
+- Workflow de GitHub Pages preparado para publicar automáticamente desde `master`.
 
 ## Siguiente objetivo
 
