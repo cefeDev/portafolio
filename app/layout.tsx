@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AM — Software Developer",
-  description: "Portafolio de AM: proyectos, habilidades y experimentos de software.",
+  title: "Andrés Ceferino — Senior Software Engineer",
+  description: "Portafolio de Andrés Ceferino: Senior Software Engineer (Full Stack, Android e IA). Proyectos, experiencia y habilidades.",
   icons: { icon: "favicon.svg", shortcut: "favicon.svg" },
 };
 

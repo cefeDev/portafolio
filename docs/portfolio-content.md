@@ -2,32 +2,36 @@
 
 ## Posicionamiento
 
-AM es un software developer que convierte problemas complejos en productos digitales claros, mantenibles y humanos.
+Andrés Ceferino es Senior Software Engineer (Full Stack, Android e IA) con más de 10 años construyendo productos en producción, hoy en FinTech y HealthTech.
 
 ## Audiencia
 
-Clientes que necesitan construir o mejorar un producto y equipos que buscan una persona capaz de moverse entre producto, diseño y código.
+Equipos y empresas que buscan un ingeniero senior remoto, y clientes que necesitan construir o mejorar un producto.
 
 ## Voz
 
-Directa, cálida, precisa y sin exageraciones. Explicar decisiones y resultados con lenguaje concreto.
+Directa, precisa y sin exageraciones. Explicar decisiones y resultados con lenguaje concreto.
 
 ## Dirección visual
 
-Tema dark profesional con una influencia cyberpunk contenida: superficies casi negras, líneas de grid, cyan como acento técnico y magenta solo como detalle. La foto de perfil aprobada está optimizada en `public/profile.jpg` para aparecer junto a la presentación principal sin saturar la carga inicial.
+Tema oscuro sobrio, alineado con la hoja de vida: azul noche, índigo como acento y menta para detalles. Tipografía del sistema, jerarquía clara y tarjetas sin efectos decorativos.
 
-## Pendientes de completar
+## Secciones
 
-- Nombre profesional completo y bio final.
-- Email profesional y redes adicionales.
-- Experiencia laboral con fechas y resultados verificables.
-- Proyectos públicos, repositorios y capturas autorizadas.
-- Testimonios o métricas que puedan publicarse.
+Perfil, proyectos, experiencia, habilidades, método con IA, formación y contacto. El detalle vive en `docs/knowledge/`.
 
 ## Proyectos destacados
 
-- MentePediatrApp — producto público: https://mentepediatrapp.com. Código: https://github.com/cefeDev/pediatricCore
-- Beauty Salon — sistema web y móvil: https://github.com/amceferino/beauty_salon_core
-- Auction App — aplicación Android: https://github.com/cefeDev/auction
+- PediatricCore · Mente Pediatra (en línea): https://mentepediatrapp.com
+- TramaCita (en desarrollo).
 
-Perfil de repositorios: https://github.com/amceferino?tab=repositories
+Beauty Salon y Auction App quedan archivados: no están en la hoja de vida vigente y sus repositorios no son públicos.
+
+## Datos que no se publican
+
+Teléfono y PDF de la hoja de vida (incluye el teléfono).
+
+## Pendientes
+
+- Capturas autorizadas de los proyectos.
+- Métricas o testimonios verificables.

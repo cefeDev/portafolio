@@ -4,8 +4,8 @@ type: project
 title: Beauty Salon
 language: es
 tags: [project, web, mobile, django, android]
-status: published
-updated_at: 2026-07-22
+status: archived
+updated_at: 2026-12-31
 source_url: https://github.com/amceferino/beauty_salon_core
 ---
 
