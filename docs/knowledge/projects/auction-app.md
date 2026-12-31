@@ -4,8 +4,8 @@ type: project
 title: Auction App
 language: es
 tags: [project, android, kotlin, jetpack-compose]
-status: published
-updated_at: 2026-07-22
+status: archived
+updated_at: 2026-12-31
 source_url: https://github.com/cefeDev/auction
 ---
 

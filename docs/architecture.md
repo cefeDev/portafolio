@@ -17,7 +17,7 @@ La UI no consulta directamente un índice vectorial. Esto mantiene la primera ve
 
 - Una única ruta pública para reducir fricción.
 - Estado de idioma local en cliente: español por defecto, inglés alternativo.
-- CSS propio sobre Tailwind para conservar una identidad visual compacta.
+- CSS propio sobre Tailwind, tema oscuro sobrio alineado con la hoja de vida.
 - Sin base de datos, autenticación, chat ni proveedor de IA en v1.
-- Los proyectos se muestran como áreas de trabajo editables hasta que existan casos de estudio aprobados.
+- Solo se enlazan productos o repositorios accesibles públicamente.
 - La foto de perfil usa un JPEG estático ya optimizado y `unoptimized` en `next/image`; así evita depender del binding Cloudflare Images durante desarrollo local y conserva una carga inicial pequeña.

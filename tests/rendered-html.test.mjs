@@ -22,18 +22,18 @@ test("server-renders the portfolio", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /AM.*Software Developer/i);
-  assert.match(html, /Código claro para problemas reales/i);
-  assert.match(html, /Herramientas para pensar y hacer/i);
-  assert.match(html, /MentePediatrApp/i);
-  assert.match(html, /https:\/\/mentepediatrapp\.com/i);
-  assert.match(html, /github\.com\/cefeDev\/pediatricCore/i);
-  assert.match(html, /github\.com\/amceferino\/beauty_salon_core/i);
-  assert.match(html, /github\.com\/cefeDev\/auction/i);
-  assert.match(html, /Beauty Salon/i);
-  assert.match(html, /Auction App/i);
-  assert.match(html, /github\.com\/amceferino/i);
-  assert.match(html, /Investigar\. Construir\. Mejorar/i);
+  assert.match(html, /Andrés Ceferino — Senior Software Engineer/);
+  assert.match(html, /Proyectos destacados/);
+  assert.match(html, /Experiencia/);
+  assert.match(html, /PediatricCore/);
+  assert.match(html, /TramaCita/);
+  assert.match(html, /MovilPay/);
+  assert.match(html, /https:\/\/mentepediatrapp\.com/);
+  assert.match(html, /github\.com\/amceferino/);
+  assert.match(html, /linkedin\.com\/in\/andresceferino/);
+  assert.match(html, /mailto:andrescefe@gmail\.com/);
+  // Private repositories and the phone number must stay out of the public page.
+  assert.doesNotMatch(html, /pediatricCore"|beauty_salon_core|cefeDev\/auction|320 478/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
   assert.match(html, /profile\.jpg/);
   assert.doesNotMatch(html, /_vinext\/image/);
